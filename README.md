@@ -11,6 +11,9 @@ A lightweight, browser-based **Chain of Command / Org Chart Builder** for creati
   - Duty position/title
   - Section/department
   - Contact details (email and phone)
+- Customize the office symbols / abbreviations shown on each card:
+  - Edit the global symbol dictionary so badges match your Wing's standards.
+  - Override the badge for an individual person with a custom office symbol.
 - Assign supervisor relationships and validate structure.
 - Drag-and-drop node re-parenting in the preview.
 - Add manual cross-links between nodes.
@@ -53,6 +56,7 @@ CSV/Excel import recognizes these columns (case-insensitive):
 - `rank` (or `grade`)
 - `position` (or `duty position`, `title`)
 - `section` (or `department`, `unit`)
+- `officeSymbol` (or `office symbol`, `symbol`, `abbreviation`, `abbr`)
 - `email`
 - `phone`
 - `supervisorName` (or `supervisor`, `reportsTo`)

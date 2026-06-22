@@ -28,3 +28,8 @@ body.print .panel:not(.preview-panel){display:none}body.presentation .layout{gri
 
 .personnel-table-wrap{max-height:275px;overflow-y:auto}
 .personnel-table-wrap thead th{position:sticky;top:0;background:var(--panel);z-index:1}
+.hint{color:var(--muted);font-size:.85rem;margin:.2rem 0 .6rem}
+.symbol-table-wrap{max-height:320px;overflow-y:auto}
+.symbol-table-wrap thead th{position:sticky;top:0;background:var(--panel);z-index:1}
+.symbol-table-wrap input{width:100%}
+#symbolTable td:first-child{width:9rem}#symbolTable td:last-child{width:6rem}

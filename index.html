@@ -52,6 +52,7 @@
         <input id="personRank" placeholder="Grade/Rank" />
         <input id="personPosition" required placeholder="Duty Position/Title" />
         <input id="personSection" placeholder="Unit/Section/Dept" />
+        <input id="personOfficeSymbol" placeholder="Office Symbol (optional)" title="Overrides the badge abbreviation for this person" />
         <input id="personEmail" type="email" placeholder="Email (optional)" />
         <input id="personPhone" placeholder="Phone (optional)" />
         <select id="personSupervisor"></select>
@@ -60,7 +61,7 @@
       </form>
       <div class="table-wrap personnel-table-wrap">
         <table id="peopleTable">
-          <thead><tr><th>Name</th><th>Rank</th><th>Position</th><th>Section</th><th>Supervisor</th><th>Actions</th></tr></thead>
+          <thead><tr><th>Name</th><th>Rank</th><th>Position</th><th>Symbol</th><th>Section</th><th>Supervisor</th><th>Actions</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
@@ -74,7 +75,22 @@
         <label class="file-btn">Import CSV <input id="importCsvInput" type="file" accept=".csv,text/csv" hidden /></label>
         <label class="file-btn">Import Excel <input id="importExcelInput" type="file" accept=".xlsx,.xls" hidden /></label>
       </div>
-      <small>CSV/Excel columns recognized: name, rank, position (or duty position), section, email, phone, supervisorName.</small>
+      <small>CSV/Excel columns recognized: name, rank, position (or duty position), section, officeSymbol (or symbol), email, phone, supervisorName.</small>
+    </section>
+
+    <section class="panel">
+      <h2>Office Symbols / Abbreviations</h2>
+      <p class="hint">Customize the badge abbreviations used on the chart so they match your Wing's standards. Editing the <strong>Symbol</strong> changes what's shown for every matching <strong>Position / Meaning</strong>. Changes are saved with the chart and included in JSON exports.</p>
+      <div class="inline-buttons wrap">
+        <button id="addSymbolBtn" type="button">Add Symbol</button>
+        <button id="resetSymbolsBtn" type="button" class="danger">Reset to Defaults</button>
+      </div>
+      <div class="table-wrap symbol-table-wrap">
+        <table id="symbolTable">
+          <thead><tr><th>Symbol</th><th>Position / Meaning</th><th>Actions</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
     </section>
 
     <section class="panel preview-panel">
